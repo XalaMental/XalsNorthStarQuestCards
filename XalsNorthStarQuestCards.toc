@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Xal's North Star: Quest Cards
+## Notes: Glowing quest cards for Polestar's guide window. Click its minimap button to turn them on; right-click to pick a color.
+## Author: Xal
+## Version: @project-version@
+## Dependencies: Polestar
+## OptionalDeps: XalsNorthStar
+## X-Polestar-Layout: xnscards
+## X-Polestar-Layout-Preset: xnscards = North Star Cards
+## Category: Polestar
+## Group: Polestar
+## X-License: All Rights Reserved
+## X-Curse-Project-ID: 1845095
+## IconTexture: Interface\AddOns\XalsNorthStarQuestCards\Icon.png
+## SavedVariables: XalsNorthStarQuestCardsDB
+
+libs\LibStub\LibStub.lua
+libs\CallbackHandler\CallbackHandler-1.0.lua
+libs\LibDataBroker\LibDataBroker-1.1.lua
+libs\LibDBIcon\LibDBIcon-1.0.lua
+
+Art.lua
+Cards.lua
+Picker.lua
+MinimapButton.lua
