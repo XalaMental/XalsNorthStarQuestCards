@@ -1,0 +1,23 @@
+package-as: XalsNorthStarQuestCards
+
+# The cards are for Polestar, so CurseForge installs Polestar along with it.
+required-dependencies:
+  - polestar
+
+# Offered next to it, never bundled: our north star arrow skin.
+optional-dependencies:
+  - xals-north-star-polestar-arrow-skin
+
+# Files/folders in the repo that shouldn't end up inside the distributed addon
+# zip - players don't need CI config or git's own housekeeping files.
+ignore:
+  - .github
+  - .gitignore
+  - images
+  - ArtSource
+
+# Use our hand-maintained, styled changelog as the release changelog on
+# CurseForge instead of the packager's auto-generated commit list.
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
